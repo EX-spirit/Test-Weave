@@ -17,6 +17,17 @@
     <strong>请通过本地启动器或 HTTPS 地址访问。</strong>
     <span id="protocolWarningText"></span>
   </div>
+  <div id="bootDiagnostics" class="boot-diagnostic" role="alert" aria-live="assertive">
+    <div class="boot-diagnostic-copy">
+      <strong>页面交互没有启动</strong>
+      <span id="bootDiagnosticsText">脚本没有按时完成加载。请确认 GitHub 仓库包含完整的 js 文件夹，并清除此站点缓存后重试。</span>
+      <ul id="bootDiagnosticsFiles" hidden></ul>
+    </div>
+    <div class="boot-diagnostic-actions">
+      <button class="button secondary small" id="bootReloadButton" type="button">重新加载</button>
+      <button class="button primary small" id="bootClearCacheButton" type="button">清除缓存并重试</button>
+    </div>
+  </div>
 
   <div class="app-shell">
     <header class="topbar">
@@ -616,6 +627,7 @@
   <input id="packFileInput" type="file" accept=".tkp,.zip" hidden>
   <div id="toastRegion" class="toast-region" aria-live="polite"></div>
 
-  <script type="module" src="./js/app.js"></script>
+  <script src="./js/boot.js?v=2.4.1"></script>
+  <script type="module" src="./js/app.js?v=2.4.1"></script>
 </body>
 </html>
