@@ -1,4 +1,4 @@
-const CACHE_NAME = "testweave-knowledge-v7";
+const CACHE_NAME = "testweave-knowledge-v8";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -11,14 +11,17 @@ const APP_SHELL = [
   "./js/ai.js",
   "./js/analysis-client.js",
   "./js/analyzer.js",
+  "./js/asset-references.js",
   "./js/code-analyzer.js",
   "./js/db.js",
   "./js/diff.js",
   "./js/knowledge-categories.js",
   "./js/limits.js",
+  "./js/log-baseline.js",
   "./js/log-worker.js",
   "./js/parser.js",
   "./js/retrieval.js",
+  "./js/rules.js",
   "./js/seed.js",
   "./js/storage.js",
   "./js/zip.js",

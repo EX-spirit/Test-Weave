@@ -1,6 +1,6 @@
 {
   "name": "testweave-knowledge",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "private": true,
   "type": "module",
   "description": "TestWeave 智测知识平台：测试原理、日志诊断、代码知识和 AI 协作",
